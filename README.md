@@ -4,6 +4,8 @@
 
 ## 安装
 
+从 [GitHub Releases](https://github.com/conganeordo/ant/releases) 下载接入包，按 [接入包指南](docs/PACKAGE.md) 在空工程试装。也可以直接从源码接入：
+
 - **Godot 4.8：** 把 [`addons/authoritative_link/`](addons/authoritative_link/) 拷到工程的 `addons/`。将 `AuthorityLink` 加入节点树，收到 `ready_for_requests` 后再调用 `request()`。
 - **Rust：** 把 [`rust/`](rust/) 放在宿主可以引用的位置。Cargo 包名为 `ant`，Rust 导入名为 `godot_game_gateway`。
 

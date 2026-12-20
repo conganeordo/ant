@@ -1,0 +1,10 @@
+[package]
+name = "ant-echo-host"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+godot_game_gateway = { package = "ant", path = "../../rust", features = ["local-tls"] }
+tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "net", "sync", "time"] }
