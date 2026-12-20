@@ -13,3 +13,4 @@ cargo test --locked --manifest-path rust/Cargo.toml --features local-tls
 - WeakNet 验证延迟、抖动与静默下的断线行为，详见 [弱网测试](WEAKNET.md)。
 
 局部测试用于复核行为，不用于推算公网延迟和服务器容量。
+[GitHub Actions](https://github.com/conganeordo/ant/actions/workflows/verify.yml) 会在 PR 上跑短连接测试，并把打包后的 ZIP 装进独立 Godot 和 Rust 工程。长时间对照见 [TLS 连接检查](../tools/ant-endurance/README.md)。
