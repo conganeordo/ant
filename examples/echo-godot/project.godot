@@ -1,0 +1,6 @@
+config_version=5
+[application]
+config/name="AuthorityLink 接入样例"
+run/main_scene="res://echo.tscn"
+[rendering]
+renderer/rendering_method="mobile"

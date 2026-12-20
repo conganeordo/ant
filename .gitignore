@@ -1,0 +1,12 @@
+/.test-run/
+/.godot-path
+/rust/target/
+.godot/
+*.pem
+*.key
+*.der
+*.log
+/dist/
+*.pfx
+*.p12
+.env
